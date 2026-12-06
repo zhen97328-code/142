@@ -1,0 +1,13 @@
+config.json
+{
+  "watchlist": [
+    {"code": "2330", "name": "台積電"},
+    {"code": "2454", "name": "聯發科"}
+  ],
+  "settings": {
+    "pool": "最愛 + 成交值前N名",
+    "top_n": 50,
+    "min_score": 4,
+    "multiplier": 2.0
+  }
+}
